@@ -1,0 +1,3 @@
+package ua.labs.jwt.audit;
+
+public enum AuditType { LOGIN_SUCCESS, LOGIN_FAILURE, ACCESS_GRANTED, ACCESS_DENIED, UNAUTHORIZED, TOKEN_INVALID }
